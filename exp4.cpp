@@ -1,0 +1,1 @@
+//implement a program to demonstrate auto and range-based for loop to traverse and print elements of a collection (array,vector,set etc.)
